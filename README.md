@@ -1,6 +1,6 @@
 # Jest Test Resources Demo
 
-Sample repository to experiment with Jest memory usage. Check out the [Red Shift](https://shift.infinite.red/) blog post about it here: 
+Sample repository to experiment with Jest memory usage. Check out the [Red Shift](https://shift.infinite.red/) blog post about it here: <not yet published>
 
 ## Usage
 
